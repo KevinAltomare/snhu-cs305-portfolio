@@ -1,2 +1,13 @@
 # snhu-cs305-portfolio
-Portfolio for CS305 - Software Security
+
+Artemis Financial was a financial consulting company that wanted to improve the security of its web application and better protect customer financial information. The company needed secure communications and a way to verify data integrity during transmission. To address these requirements, I refactored the application to use HTTPS, generated a self-signed certificate using Java Keytool, and implemented a SHA-256 checksum feature to verify data integrity.
+
+One thing I think I did well during this project was identifying security weaknesses in the original application and implementing solutions to address them. The original application did not use encrypted communications and did not provide a way to verify that transmitted data had not been altered. Secure coding is important because it helps protect sensitive information, reduces security risks, and builds trust in software systems. Software security adds value to an organization by helping prevent data breaches and protecting customer information.
+
+One of the most helpful parts of the project was learning how different security technologies work together. Configuring HTTPS, creating certificates, and implementing a checksum feature helped me better understand how encryption, hashing, and secure communications support application security. The vulnerability assessment process also showed how security testing can be used to identify areas for improvement.
+
+To increase security, I added multiple layers of protection to the application. HTTPS was configured to encrypt communications, a digital certificate was created to support secure connections, and SHA-256 hashing was implemented to verify data integrity. After refactoring the code, I used OWASP Dependency-Check to scan the project for known vulnerabilities and verify that my changes did not introduce additional security issues. I also tested the application by running it and verifying that the secure /hash endpoint functioned correctly.
+
+This project introduced me to several tools and practices that will be helpful in future coursework and professional development, including Java Keytool, HTTPS configuration, SHA-256 hashing, OWASP Dependency-Check, and secure coding best practices. These tools provided practical experience with software security concepts that are commonly used in industry.
+
+For future employers, I would highlight this project as an example of my ability to analyze software security requirements, implement secure coding practices, configure secure communications, and perform vulnerability testing. The completed report and refactored code demonstrate my understanding of software security principles and my ability to apply them in a working Java application.
